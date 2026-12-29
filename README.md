@@ -15,10 +15,9 @@
 <br>
 
 - 🔭 I’m currently working on [KeepClicking](https://github.com/limatila/KeepClicking), a voice-oriented detection of mouse commands <br>
-- 🌱 I’m currently learning FastAPI, with Celery and Redis, running on Docker<br>
-- ⚡ Fun fact 1: I prefer simplicity, but i also like to inovate<br>
-- ⚡ Fun fact 2: I prefer tabs over spaces, in 4-space size <br>
-- ⚡ In my free time i play games and listen to music
+- 🌱 I’m currently learning AI agentic solution with internal RAG and cost-efficiency measures<br>
+- ⚡ Fun fact: I prefer simplicity and completeness, while innovating<br>
+- ⚡ In my free time i play games and listen to various genres of music.
 
 ###
 
